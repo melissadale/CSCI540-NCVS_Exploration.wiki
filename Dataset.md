@@ -3,6 +3,6 @@
 
 #Variables
 ##Age
-![Ages for all years](https://github.com/melissadale/CSCI540-NCVS_Exploration/tree/master/img/Ages.png "Ages - All")
+![Ages for all the years](https://github.com/melissadale/CSCI540-NCVS_Exploration/tree/master/img/Ages.png)
 
-![Ages for individual years](https://github.com/melissadale/CSCI540-NCVS_Exploration/tree/master/img/Ages-Years.png "Ages - All")
+![Ages for Individual years](https://github.com/melissadale/CSCI540-NCVS_Exploration/tree/master/img/Ages-Years.png)
