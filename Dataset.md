@@ -3,6 +3,11 @@
 
 #Variables
 ##Age
-![Ages for all the years](https://github.com/melissadale/CSCI540-NCVS_Exploration/tree/master/img/Ages.png)
+[[Ages.png]]
 
-![Ages for Individual years](https://github.com/melissadale/CSCI540-NCVS_Exploration/tree/master/img/Ages-Years.png)
+[[Ages-Years.png]]
+
+##Income
+[[Income.png]]
+
+[[Income-Years.png]]
